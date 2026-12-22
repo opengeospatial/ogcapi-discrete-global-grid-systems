@@ -40,6 +40,9 @@ The columns for each part list the conformance classes of the standard that are 
 | https://dggs.geoinsight.ai[API prototype by GeoInsight]
 | info@geoinsight.ai[@GeoInsight]
 
+| https://mailwoman.post[Mailwoman] (https://github.com/sister-software/mailwoman[source], https://portal.ogc.org/public_ogc/compliance/product.php?pid=1905[OGC product listing])
+| mailto:hello@sister.software[Teffen Ellis / Sister Software] (https://github.com/GirlBossRush[@GirlBossRush])
+
 | TBA
 | TBA
 
